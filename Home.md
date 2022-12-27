@@ -112,6 +112,7 @@ or you could just git clone my dotfiles</pre>
 
 <p><code>$ git clone https://github.com/testpilotuk/myVoidLinuxBup.git</code></p>
 <p>Now create dirs and cp dotfiles</p>
+<hr>
 
 Set a new background using nitrogen
 
