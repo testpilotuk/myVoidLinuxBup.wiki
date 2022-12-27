@@ -153,6 +153,10 @@ tint2 & </pre>
 <code>$ obconf</code> - openbox theme changer I chose Raven<br>
 <code>$ lxappearance</code> - gtk theme changer I chose Adwaita-dark</p>
 
+<hr>
+
+## Notes:
+
 <p>
 YouTube <a href="https://youtu.be/N_8ieQAThqk">video by General F Stab</a> on installing Void Linux with i3-gaps</p>
 
@@ -161,10 +165,6 @@ YouTube <a href="https://youtu.be/r5HzpWK7SBY">video by downthecrop</a> on insta
 
 <p>
 YouTube <a href="https://youtu.be/T-rQ7iV0agY">video by DistroTube</a> on installing Openbox</p>
-
-<hr>
-
-## Notes:
 
 <pre>
 Edit:
