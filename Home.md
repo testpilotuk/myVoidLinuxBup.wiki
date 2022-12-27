@@ -68,12 +68,13 @@ Set keyboard layout if needed:<br>
 ## Window manager
 <pre>
 <code>$ sudo xbps-install openbox obconf obmenu-generator picom tint2 xterm</code>
-<code>$ sudo xbps-install lightdm lightdm-gtk3-greeter alacritty lxappearance (Polkit will be installed as a dependency)</code>
+<code>$ sudo xbps-install lightdm lightdm-gtk3-greeter alacritty lxappearance</code> 
 <code>$ sudo xbps-install nitrogen pipewire pipewire-pluse NetworkManager git curl wget</code>
 <code>$ sudo xbps-install fontmanager firefox dmenu xdg-desktop-portal-gtk cups avahi nss-mdns</code>
 <code>$ sudo xbps-install gnome-backgrounds mate-backgrounds nerd-fonts nerd-fonts-otf</code>
 <code>$ sudo xbps-install system-config-printer Thunar leafpad</code>
 </pre>
+<p><strong>NOTE: </strong>Polkit will be installed as a dependency</p>
 <p>
 <code>$ sudo ln -s /etc/sv/cupsd /var/service</code><br>
 <code>$ sudo ln -s /etc/sv/avahi-daemon /var/service</code><br>
@@ -136,20 +137,21 @@ tint2 & </pre>
 
 <p>
 <code>$ sudo xbps-install breeze gnome-themes-standard</code><br>
-<code>$ sudo xbps-remove lxappearance-obconf (cures segmentation error if you have it)</code><br>
-<code>$ obmenu-generator -p</code></p>      
+<code>$ sudo xbps-remove lxappearance-obconf</code> - cures segmentation error if you have it<br>
+<code>$ obmenu-generator -p</code> - generates a menu based on installed apps</p>      
 
-Edit the .config/obmenu-generator/config.pl and change geany to leafpad
-Right click menu > advanced settings > obmenu-generator > Menu Schema and change the menu default apps
+<p>Edit the .config/obmenu-generator/config.pl and change geany to leafpad</p>
+<p>Go to your right click menu > advanced settings > obmenu-generator > Menu Schema and change the menu default apps to ones you have installed</p>
 
-git clone https://github.com/addy-dclxvi/openbox-theme-collections ~/.themes 
-(for some nice openbox themes)
+<p>For some nice <a href="https://github.com/addy-dclxvi/openbox-theme-collections">openbox themes</a>: <br>
+<code>$ git clone https://github.com/addy-dclxvi/openbox-theme-collections ~/.themes</code></p>
 
-https://github.com/downthecrop/tint2-theme-collections
-(for some nice tint2 themes)
+<p>For some nice <a href="https://github.com/downthecrop/tint2-theme-collections">tint2 themes</a>: <br>
+<code>$ git clone https://github.com/downthecrop/tint2-theme-collections.git</code></p>
 
-obconf (openbox theme changer - Raven)
-lxappearance (gtk theme changer - Adwaita-dark)
+<p>
+<code>$ obconf</code> - openbox theme changer I chose Raven<br>
+<code>$ lxappearance</code> - gtk theme changer I chose Adwaita-dark</p>
 
 https://youtu.be/r5HzpWK7SBY
 (youTube video on Installing openbox)
