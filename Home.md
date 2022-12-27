@@ -26,14 +26,22 @@ use DOS (MBR) for BIOS system (gpt for efi)</p>
 <li>swap = 2x Ram</li>
 <li>/ = rest of disk</li>
 </ol>
+<p>reboot after install</p>
+
+## User (my user has not been created after install)
+<p>
+<code># useradd -m chris </code><br>
+<code># passwd chris (then follow prompts)</code><br>
+<code># usermod -a -G wheel,floppy,audio,video,cdrom,optical,kvm,xbuilder chris</code><br>
+<code># mkdir Documents Downloads Music Pictures Public videos</code></p>
 
 ## Setup mirrors including non-free repository
 <pre>
-<code>sudo xbps-install -Su xbps</code>
-<code>sudo xbps-install -S void-repo-nonfree</code>
-<code>sudo mkdir -p /etc/xbps.d</code>
-<code>sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/</code> (use tab to see all repositories)
-<code>sudo cp /usr/share/xbps.d/10-repository-nonfree.conf /etc/xbps.d/</code>
+<code>$ sudo xbps-install -Su xbps</code>
+<code>$ sudo xbps-install -S void-repo-nonfree</code>
+<code>$ sudo mkdir -p /etc/xbps.d</code>
+<code>$ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/</code> (use tab to see all repositories)
+<code>$ sudo cp /usr/share/xbps.d/10-repository-nonfree.conf /etc/xbps.d/</code>
 </pre>
 <p><strong>NOTE: </strong>Edit the config files to a repository near you using void doc as a guide.<br>
 keep /current at the end eg https://repo-de.voidlinux.org/current</p>
@@ -42,28 +50,20 @@ keep /current at the end eg https://repo-de.voidlinux.org/current</p>
 <code>$ sudo xbps-install -Su  (check for updates)</code><br>
 <code>$ sudo xbps-install -S xorg dbus elogind vim</code>
 </p>
-xorg for x11
-dbus for inter-process comms
-elogind tracks logged in users 
-vim to replace vi
+<p> I use xorg for my display server, dbus for inter-process comms, elogind tracks logged in users and I prefer to use vim rather than vi.</p>
 
-Symbolic links to auto run services:
-sudo ln -s /etc/sv/dbus /var/service  
-sudo ln -s /etc/sv/elogind /var/service
+<p>Symbolic links to auto run services:<br>
+<code>$ sudo ln -s /etc/sv/dbus /var/service</code><br>
+<code>$ sudo ln -s /etc/sv/elogind /var/service</code></p>
+<p>
+Start services now:<br>
+<code>$ sudo sv up dbus</code><br>
+<code>$ sudo sv up elogind</code></p>
+<p>
+Set keyboard layout if needed:<br>
+<code>$ sudo setxkbmap -layout gb</code></p>
 
-Start services now:
-sudo sv up dbus
-sudo sv up elogind
 
-Set keyboard layout if needed:
-sudo setxkbmap -layout gb
-
-Users
-=====
-useradd -m chris 
-passwd chris (then follow prompts)
-usermod -a -G wheel,floppy,audio,video,cdrom,optical,kvm,xbuilder chris
-mkdir Documents Downloads Music Pictures Public videos
 
 Window manager
 =============
