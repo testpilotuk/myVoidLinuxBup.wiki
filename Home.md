@@ -63,7 +63,7 @@ Start services now:<br>
 Set keyboard layout if needed:<br>
 <code>$ sudo setxkbmap -layout gb</code></p>
 
-
+<hr>
 
 ## Window manager
 <pre>
@@ -107,24 +107,37 @@ Enter the following lines:
     xrandr --output Virtual-1 --mode 1920x1080 --rate 60
     tint2 &
     nitrogen --restore 
+</pre>
+<p>or you could just git clone my dotfiles<br>
+<code>$ git clone https://github.com/testpilotuk/myVoidLinuxBup.git</code></p>
+<p>Now create directories on your system and copy the config files</p>
 
-or you could just git clone my dotfiles</pre>
-
-<p><code>$ git clone https://github.com/testpilotuk/myVoidLinuxBup.git</code></p>
-<p>Now create dirs and cp dotfiles</p>
+<p>Set a new background using nitrogen.<br>
+Now logout and log back in to check everything is working as expected.</p>
 <hr>
 
-Set a new background using nitrogen
+## Pipewire set up
 
-https://github.com/yurifuko/dotfiles/wiki/Guides#how-to-pipewire-w-wireplumber-on-void-linux
-(tutorial on setting up pipewire in voidlinux)
+<p>For a complete tutorial on the initial setup of Pipewire read <a href="https://github.com/yurifuko/dotfiles/wiki/Guides#how-to-pipewire-w-wireplumber-on-void-linux">Yurifuko's Wiki</a></p>
 
-vim .config/openbox/autostart and add pipewire &
-loginctl reboot
+<p>Edit .config/openbox/autostart and add pipewire & to the file like this:<br>
+<pre>
+xrandr --output Virtual-1 --mode 1920x1080 --rate 60 &
+picom --config ~/.config/picom/picom.conf &
+pipewire &
+(sleep 2s && nitrogen --restore --set-scaled) &
+tint2 & </pre>
 
-sudo xbps-install breeze gnome-themes-standard
-sudo xbps-remove lxappearance-obconf (removes segmentation error)
-obmenu-generator -p      
+<code>$ loginctl reboot</code></p>
+
+<hr>
+
+## Some customisation 
+
+<p>
+<code>$ sudo xbps-install breeze gnome-themes-standard</code><br>
+<code>$ sudo xbps-remove lxappearance-obconf (cures segmentation error if you have it)</code><br>
+<code>$ obmenu-generator -p</code></p>      
 
 Edit the .config/obmenu-generator/config.pl and change geany to leafpad
 Right click menu > advanced settings > obmenu-generator > Menu Schema and change the menu default apps
