@@ -81,23 +81,37 @@ Set keyboard layout if needed:<br>
 <code>$ sudo sv up avahi-daemon</code><br>
 <code>$ system-config-printer</code></p>
 <p>
-<code>sudo vim /etc/lightdm/lightdm.conf</code><br>
+<hr>
+
+### Edit lightdm.conf
+
+<code>$ sudo vim /etc/lightdm/lightdm.conf</code><br>
 <code>/Seat</code></p>
 <p>uncomment greeter-session  and change to your greeter eg lightdm-gtk3-greeter</p>
 <p><code>:wq</code></p>
+<hr>
+<p><code>$ sudo ln -s /etc/sv/lightdm /var/service</code></p>
+<p>Now login using your new graphical login manager</p>
 
-sudo ln -s /etc/sv/lightdm /var/service
+### Now install some favourites
 
-sudo xbps-install btop exa starship tldr
+<p><code>$ sudo xbps-install btop exa starship tldr</code></p>
+<hr>
 
-vim .config/openbox/autostart (not created by default)
+### Create and edit autostart
+
+<p>
+<code>$ vim .config/openbox/autostart</code></p>
+<pre>
+Enter the following lines:
     xrandr --output Virtual-1 --mode 1920x1080 --rate 60
     tint2 &
     nitrogen --restore 
 
-or 
-git clone https://github.com/testpilotuk/myVoidLinuxBup.git
-(create dirs and cp dotfiles)
+or you could just git clone my dotfiles</pre>
+
+<p><code>$ git clone https://github.com/testpilotuk/myVoidLinuxBup.git</code></p>
+<p>Now create dirs and cp dotfiles</p>
 
 Set a new background using nitrogen
 
