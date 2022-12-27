@@ -11,7 +11,7 @@
 <code>sudo xbps-remove       (item-to-remove)</code>
 </pre>
 
-<p>For a more in-depth description see: <a href="https://docs.voidlinux.org/xbps/index.html">Void Linux XBPS Package Manager</a></p>
+<p>For a more in-depth description see: <a href="https://docs.voidlinux.org/xbps/index.html" target="_blank">Void Linux XBPS Package Manager</a></p>
 <p>Run the folowing command to start the install process:<br>
 <code>$ void-installer</code></p>
 <p><strong>NOTE: </strong>Install the network version - not local</p>
@@ -40,10 +40,10 @@ use DOS (MBR) for BIOS system (gpt for efi)</p>
 <code>$ sudo xbps-install -Su xbps</code>
 <code>$ sudo xbps-install -S void-repo-nonfree</code>
 <code>$ sudo mkdir -p /etc/xbps.d</code>
-<code>$ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/</code> (use tab to see all repositories)
+<code>$ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/</code> 
 <code>$ sudo cp /usr/share/xbps.d/10-repository-nonfree.conf /etc/xbps.d/</code>
 </pre>
-<p><strong>NOTE: </strong>Edit the config files to a repository near you using void doc as a guide.<br>
+<p><strong>NOTE: </strong>Edit the config files to a repository near you using <a href="https://docs.voidlinux.org/xbps/repositories/mirrors/index.html" target="_blank">Void documentation</a> as a guide.<br>
 keep /current at the end eg https://repo-de.voidlinux.org/current</p>
 <p>
 <code>$ sudo xbps-install -S (to sync mirrors)</code><br>
@@ -65,15 +65,15 @@ Set keyboard layout if needed:<br>
 
 
 
-Window manager
-=============
-sudo xbps-install openbox obconf obmenu-generator picom tint2 xterm
-sudo xbps-install lightdm lightdm-gtk3-greeter alacritty lxappearance (Polkit will be installed as a dependency) 
-sudo xbps-install nitrogen pipewire pipewire-pluse NetworkManager git curl wget
-sudo xbps-install fontmanager firefox dmenu xdg-desktop-portal-gtk cups avahi nss-mdns
-sudo xbps-install gnome-backgrounds mate-backgrounds nerd-fonts nerd-fonts-otf
-sudo xbps-install system-config-printer Thunar leafpad
-
+## Window manager
+<pre>
+<code>$ sudo xbps-install openbox obconf obmenu-generator picom tint2 xterm</code><br>
+<code>$ sudo xbps-install lightdm lightdm-gtk3-greeter alacritty lxappearance (Polkit will be installed as a dependency)</code><br>
+<code>$ sudo xbps-install nitrogen pipewire pipewire-pluse NetworkManager git curl wget</code><br>
+<code>$ sudo xbps-install fontmanager firefox dmenu xdg-desktop-portal-gtk cups avahi nss-mdns</code><br>
+<code>$ sudo xbps-install gnome-backgrounds mate-backgrounds nerd-fonts nerd-fonts-otf</code><br>
+<code>$ sudo xbps-install system-config-printer Thunar leafpad</code><br>
+</pre>
 sudo ln -s /etc/sv/cupsd /var/service
 sudo ln -s /etc/sv/avahi-daemon /var/service
 sudo sv up cupsd
