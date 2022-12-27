@@ -11,7 +11,7 @@
 <code>sudo xbps-remove       (item-to-remove)</code>
 </pre>
 
-<p>For a more in-depth description see: <a href="https://docs.voidlinux.org/xbps/index.html" target="_blank">Void Linux XBPS Package Manager</a></p>
+<p>For a more in-depth description see: <a href="https://docs.voidlinux.org/xbps/index.html">Void Linux XBPS Package Manager</a></p>
 <p>Run the folowing command to start the install process:<br>
 <code>$ void-installer</code></p>
 <p><strong>NOTE: </strong>Install the network version - not local</p>
@@ -43,7 +43,7 @@ use DOS (MBR) for BIOS system (gpt for efi)</p>
 <code>$ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/</code> 
 <code>$ sudo cp /usr/share/xbps.d/10-repository-nonfree.conf /etc/xbps.d/</code>
 </pre>
-<p><strong>NOTE: </strong>Edit the config files to a repository near you using <a href="https://docs.voidlinux.org/xbps/repositories/mirrors/index.html" target="_blank">Void documentation</a> as a guide.<br>
+<p><strong>NOTE: </strong>Edit the config files to a repository near you using <a href="https://docs.voidlinux.org/xbps/repositories/mirrors/index.html">Void documentation</a> as a guide.<br>
 keep /current at the end eg https://repo-de.voidlinux.org/current</p>
 <p>
 <code>$ sudo xbps-install -S (to sync mirrors)</code><br>
@@ -67,24 +67,24 @@ Set keyboard layout if needed:<br>
 
 ## Window manager
 <pre>
-<code>$ sudo xbps-install openbox obconf obmenu-generator picom tint2 xterm</code><br>
-<code>$ sudo xbps-install lightdm lightdm-gtk3-greeter alacritty lxappearance (Polkit will be installed as a dependency)</code><br>
-<code>$ sudo xbps-install nitrogen pipewire pipewire-pluse NetworkManager git curl wget</code><br>
-<code>$ sudo xbps-install fontmanager firefox dmenu xdg-desktop-portal-gtk cups avahi nss-mdns</code><br>
-<code>$ sudo xbps-install gnome-backgrounds mate-backgrounds nerd-fonts nerd-fonts-otf</code><br>
-<code>$ sudo xbps-install system-config-printer Thunar leafpad</code><br>
+<code>$ sudo xbps-install openbox obconf obmenu-generator picom tint2 xterm</code>
+<code>$ sudo xbps-install lightdm lightdm-gtk3-greeter alacritty lxappearance (Polkit will be installed as a dependency)</code>
+<code>$ sudo xbps-install nitrogen pipewire pipewire-pluse NetworkManager git curl wget</code>
+<code>$ sudo xbps-install fontmanager firefox dmenu xdg-desktop-portal-gtk cups avahi nss-mdns</code>
+<code>$ sudo xbps-install gnome-backgrounds mate-backgrounds nerd-fonts nerd-fonts-otf</code>
+<code>$ sudo xbps-install system-config-printer Thunar leafpad</code>
 </pre>
-sudo ln -s /etc/sv/cupsd /var/service
-sudo ln -s /etc/sv/avahi-daemon /var/service
-sudo sv up cupsd
-sudo sv up avahi-daemon
-
-system-config-printer
-
-sudo vim /etc/lightdm/lightdm.conf
-/Seat
-uncomment greeter-session  and change to your greeter eg lightdm-gtk3-greeter
-:wq
+<p>
+<code>$ sudo ln -s /etc/sv/cupsd /var/service</code><br>
+<code>$ sudo ln -s /etc/sv/avahi-daemon /var/service</code><br>
+<code>$ sudo sv up cupsd</code><br>
+<code>$ sudo sv up avahi-daemon</code><br>
+<code>$ system-config-printer</code></p>
+<p>
+<code>sudo vim /etc/lightdm/lightdm.conf</code><br>
+<code>/Seat</code></p>
+<p>uncomment greeter-session  and change to your greeter eg lightdm-gtk3-greeter</p>
+<p><code>:wq</code></p>
 
 sudo ln -s /etc/sv/lightdm /var/service
 
