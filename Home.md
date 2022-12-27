@@ -157,7 +157,10 @@ tint2 & </pre>
 YouTube <a href="https://youtu.be/N_8ieQAThqk">video by General F Stab</a> on installing Void Linux with i3-gaps</p>
 
 <p>
-YouTube <a href="https://youtu.be/r5HzpWK7SBY">video by downthecrop</a> on Installing openbox</p>
+YouTube <a href="https://youtu.be/r5HzpWK7SBY">video by downthecrop</a> on installing Openbox</p>
+
+<p>
+YouTube <a href="https://youtu.be/T-rQ7iV0agY">video by DistroTube</a> on installing Openbox</p>
 
 <hr>
 
