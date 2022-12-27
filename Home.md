@@ -147,16 +147,26 @@ tint2 & </pre>
 <code>$ git clone https://github.com/addy-dclxvi/openbox-theme-collections ~/.themes</code></p>
 
 <p>For some nice <a href="https://github.com/downthecrop/tint2-theme-collections">tint2 themes</a>: <br>
-<code>$ git clone https://github.com/downthecrop/tint2-theme-collections.git</code></p>
+<code>$ git clone https://github.com/downthecrop/tint2-theme-collections.git ~/.config/tint2 --depth 1</code></p>
 
 <p>
 <code>$ obconf</code> - openbox theme changer I chose Raven<br>
 <code>$ lxappearance</code> - gtk theme changer I chose Adwaita-dark</p>
 
-https://youtu.be/r5HzpWK7SBY
-(youTube video on Installing openbox)
+<p>
+YouTube <a href="https://youtu.be/N_8ieQAThqk">video by General F Stab</a> on installing Void Linux with i3-gaps</p>
 
+<p>
+YouTube <a href="https://youtu.be/r5HzpWK7SBY" video by downthecrop</a> on Installing openbox 
+
+<hr>
+
+## Notes:
+
+<pre>
 Edit:
 .config/tint2rc (for panel changes)
 .config/openbox/rc.xml (for keybindings)
 
+or use your new right click menu links
+</pre>
