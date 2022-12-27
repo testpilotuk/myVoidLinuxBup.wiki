@@ -1,0 +1,132 @@
+# Void Linux X86_64 Base Image Install Guide (for me)
+<p>Welcome to the myVoidLinuxBup wiki! These are my personal notes to guide me through installing Void Linux Base image and create a customised version of an Openbox desktop with X11 display server and Pipewire for sound. If others are able to make use of it that's great too, I will attempt to make this wiki more legible over time. During the install you will use the following credentials</p>
+<p>User: root pw: voidlinux<p>
+
+## xbps package manager
+<pre>
+<code>sudo xbps-install -S   (syncs mirrors)</code>
+<code>sudo xbps-install -Su  (updates installed software)</code>
+<code>sudo xbps-query -Rs    (item to search for)</code>
+<code>sudo xbps-install -S   (item to install)</code>
+<code>sudo xbps-remove       (item-to-remove)</code>
+</pre>
+
+<p>For a more in-depth description see: <a href="https://docs.voidlinux.org/xbps/index.html">Void Linux XBPS Package Manager</a></p>
+<p>Run the folowing command to start the install process:<br>
+<code>$ void-installer</code></p>
+<p><strong>NOTE: </strong>Install the network version - not local</p>
+
+## Partitioning
+<p>
+use CFdisk for partioning.<br>
+use DOS (MBR) for BIOS system (gpt for efi)</p>
+<p><strong>NOTE: </strong>I use 3 Primary partions:</p>
+<ol>
+<li>boot vFAT32 = 1GB</li>
+<li>swap = 2x Ram</li>
+<li>/ = rest of disk</li>
+</ol>
+
+## Setup mirrors including non-free repository
+<pre>
+<code>sudo xbps-install -Su xbps</code>
+<code>sudo xbps-install -S void-repo-nonfree</code>
+<code>sudo mkdir -p /etc/xbps.d</code>
+<code>sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/</code> (use tab to see all repositories)
+<code>sudo cp /usr/share/xbps.d/10-repository-nonfree.conf /etc/xbps.d/</code>
+</pre>
+<p><strong>NOTE: </strong>Edit the config files to a repository near you using void doc as a guide.<br>
+keep /current at the end eg https://repo-de.voidlinux.org/current</p>
+<p>
+<code>$ sudo xbps-install -S (to sync mirrors)</code><br>
+<code>$ sudo xbps-install -Su  (check for updates)</code><br>
+<code>$ sudo xbps-install -S xorg dbus elogind vim</code>
+</p>
+xorg for x11
+dbus for inter-process comms
+elogind tracks logged in users 
+vim to replace vi
+
+Symbolic links to auto run services:
+sudo ln -s /etc/sv/dbus /var/service  
+sudo ln -s /etc/sv/elogind /var/service
+
+Start services now:
+sudo sv up dbus
+sudo sv up elogind
+
+Set keyboard layout if needed:
+sudo setxkbmap -layout gb
+
+Users
+=====
+useradd -m chris 
+passwd chris (then follow prompts)
+usermod -a -G wheel,floppy,audio,video,cdrom,optical,kvm,xbuilder chris
+mkdir Documents Downloads Music Pictures Public videos
+
+Window manager
+=============
+sudo xbps-install openbox obconf obmenu-generator picom tint2 xterm
+sudo xbps-install lightdm lightdm-gtk3-greeter alacritty lxappearance (Polkit will be installed as a dependency) 
+sudo xbps-install nitrogen pipewire pipewire-pluse NetworkManager git curl wget
+sudo xbps-install fontmanager firefox dmenu xdg-desktop-portal-gtk cups avahi nss-mdns
+sudo xbps-install gnome-backgrounds mate-backgrounds nerd-fonts nerd-fonts-otf
+sudo xbps-install system-config-printer Thunar leafpad
+
+sudo ln -s /etc/sv/cupsd /var/service
+sudo ln -s /etc/sv/avahi-daemon /var/service
+sudo sv up cupsd
+sudo sv up avahi-daemon
+
+system-config-printer
+
+sudo vim /etc/lightdm/lightdm.conf
+/Seat
+uncomment greeter-session  and change to your greeter eg lightdm-gtk3-greeter
+:wq
+
+sudo ln -s /etc/sv/lightdm /var/service
+
+sudo xbps-install btop exa starship tldr
+
+vim .config/openbox/autostart (not created by default)
+    xrandr --output Virtual-1 --mode 1920x1080 --rate 60
+    tint2 &
+    nitrogen --restore 
+
+or 
+git clone https://github.com/testpilotuk/myVoidLinuxBup.git
+(create dirs and cp dotfiles)
+
+Set a new background using nitrogen
+
+https://github.com/yurifuko/dotfiles/wiki/Guides#how-to-pipewire-w-wireplumber-on-void-linux
+(tutorial on setting up pipewire in voidlinux)
+
+vim .config/openbox/autostart and add pipewire &
+loginctl reboot
+
+sudo xbps-install breeze gnome-themes-standard
+sudo xbps-remove lxappearance-obconf (removes segmentation error)
+obmenu-generator -p      
+
+Edit the .config/obmenu-generator/config.pl and change geany to leafpad
+Right click menu > advanced settings > obmenu-generator > Menu Schema and change the menu default apps
+
+git clone https://github.com/addy-dclxvi/openbox-theme-collections ~/.themes 
+(for some nice openbox themes)
+
+https://github.com/downthecrop/tint2-theme-collections
+(for some nice tint2 themes)
+
+obconf (openbox theme changer - Raven)
+lxappearance (gtk theme changer - Adwaita-dark)
+
+https://youtu.be/r5HzpWK7SBY
+(youTube video on Installing openbox)
+
+Edit:
+.config/tint2rc (for panel changes)
+.config/openbox/rc.xml (for keybindings)
+
