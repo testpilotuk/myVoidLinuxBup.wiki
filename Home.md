@@ -96,7 +96,10 @@ Set keyboard layout if needed:<br>
 
 ### Now install some favourites
 
-<p><code>$ sudo xbps-install btop exa starship tldr neofetch ImageMagick feh gimp</code></p>
+<p><code>$ sudo xbps-install btop exa starship tldr neofetch ImageMagick feh</code><br>
+<code>$ sudo xbps-install gimp inkscape libreoffice</code></p>
+<p><strong>NOTE: </strong>My rc.xml config assigns ImageMagick to the print screen key for screen shots.</p>
+
 <hr>
 
 ### Create and edit autostart
@@ -113,7 +116,7 @@ Enter the following lines:
 <code>$ git clone https://github.com/testpilotuk/myVoidLinuxBup.git</code></p>
 <p>Now create directories on your system and copy the config files</p>
 
-<p>Set a new background using nitrogen.<br>
+<p>Set a new background using nitrogen by clicking preferences and adding the directories  for the backgrounds you installed.<br>
 Now logout and log back in to check everything is working as expected.</p>
 <hr>
 
