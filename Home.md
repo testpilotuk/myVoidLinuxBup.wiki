@@ -96,7 +96,7 @@ Set keyboard layout if needed:<br>
 
 ### Now install some favourites
 
-<p><code>$ sudo xbps-install btop exa starship tldr</code></p>
+<p><code>$ sudo xbps-install btop exa starship tldr neofetch</code></p>
 <hr>
 
 ### Create and edit autostart
