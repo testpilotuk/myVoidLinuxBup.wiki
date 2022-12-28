@@ -4,7 +4,7 @@
 
 <img src="/images/testpilotuk-openbox-desktop.png" alt="Openbox Desktop">
 
-![Openbox desktop](images/testpilotuk-openbox-desktop.png)
+![Openbox desktop](/images/testpilotuk-openbox-desktop.png)
 
 ## xbps package manager
 <pre>
