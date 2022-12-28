@@ -153,6 +153,10 @@ tint2 & </pre>
 <code>$ obconf</code> - openbox theme changer I chose Raven<br>
 <code>$ lxappearance</code> - gtk theme changer I chose Adwaita-dark</p>
 
+<p>
+Improve firefox font rendering by taking away bitmap fonts<br>
+<code>$ sudo ln -s /usr/share/fontconfig/conf.avail/70-no-bitmaps.conf /etc/fonts/conf.d/</code></p>
+
 <hr>
 
 ## Notes:
