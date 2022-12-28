@@ -2,8 +2,6 @@
 <p>Welcome to the myVoidLinuxBup wiki! These are my personal notes to guide me through installing Void Linux Base image and create a customised version of an Openbox desktop with X11 display server and Pipewire for sound. If others are able to make use of it that's great too, I will attempt to make this wiki more legible over time. During the install you will use the following credentials</p>
 <p>User: root pw: voidlinux<p>
 
-<img src="/images/testpilotuk-openbox-desktop.png" alt="Openbox Desktop">
-
 ![Openbox desktop](/images/testpilotuk-openbox-desktop.png)
 
 ## xbps package manager
