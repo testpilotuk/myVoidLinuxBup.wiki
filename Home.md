@@ -168,7 +168,7 @@ Improve firefox font rendering by taking away bitmap fonts<br>
 
 ### Logout UI
 
-<p>For this I use Clearine see okitavera's <a href="">github page</a><br>
+<p>For this I use Clearine see okitavera's <a href="https://github.com/okitavera/clearine">github page</a><br>
 <code>$ sudo xbps-install -S clearine</code></p>
 <p>Copy /etc/clearine.conf to ~/.config/clearine.conf and change the commands as we are using elogind:<br>
 <code>restart = loginctl reboot</code><br>
