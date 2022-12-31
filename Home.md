@@ -154,7 +154,7 @@ tint2 & </pre>
 <code>$ git clone https://github.com/addy-dclxvi/openbox-theme-collections ~/.themes</code></p>
 
 <p>For some nice <a href="https://github.com/downthecrop/tint2-theme-collections">tint2 themes</a>: <br>
-<code>$ git clone https://github.com/downthecrop/tint2-theme-collections.git ~/.config/tint2 --depth 1</code></p>
+<code>$ git clone https://github.com/downthecrop/tint2-theme-collections.git ~/.config/tint2</code></p>
 
 <p>
 <code>$ obconf</code> - openbox theme changer I chose Raven<br>
@@ -165,6 +165,15 @@ Improve firefox font rendering by taking away bitmap fonts<br>
 <code>$ sudo ln -s /usr/share/fontconfig/conf.avail/70-no-bitmaps.conf /etc/fonts/conf.d/</code></p>
 
 <hr>
+
+### Logout UI
+
+<p>For this I use Clearine see okitavera's <a href="">github page</a><br>
+<code>$ sudo xbps-install -S clearine</code></p>
+<p>Copy /etc/clearine.conf to ~/.config/clearine.conf and change the commands as we are using elogind:<br>
+<code>restart = loginctl reboot</code><br>
+<code>shutdown = loginctl poweroff</code></p>
+<p>Or just copy my config over to ~/.config/</p>
 
 ## Notes:
 
@@ -184,5 +193,3 @@ Edit:
 
 or use your new right click menu links
 </pre>
-
-Logout manager - clearine
