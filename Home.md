@@ -184,3 +184,5 @@ Edit:
 
 or use your new right click menu links
 </pre>
+
+Logout manager - clearine
