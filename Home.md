@@ -47,7 +47,7 @@ use DOS (MBR) for BIOS system (gpt for efi)</p>
 <code>$ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/</code> 
 <code>$ sudo cp /usr/share/xbps.d/10-repository-nonfree.conf /etc/xbps.d/</code>
 </pre>
-<p><strong>NOTE: </strong>Edit the config files to a repository near you using <a href="https://docs.voidlinux.org/xbps/repositories/mirrors/index.html">Void documentation</a> as a guide.<br>
+<p><strong>NOTE: </strong>Edit the config files to a repository near you using <a href="https://docs.voidlinux.org/xbps/repositories/mirrors/index.html">Void Mirrors</a> as a guide.<br>
 keep /current at the end eg https://repo-de.voidlinux.org/current</p>
 <p>
 <code>$ sudo xbps-install -S (to sync mirrors)</code><br>
