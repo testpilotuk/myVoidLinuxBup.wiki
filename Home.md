@@ -140,7 +140,7 @@ tint2 & </pre>
 
 <hr>
 
-## Some customisation 
+### Some customisation 
 
 <p>
 <code>$ sudo xbps-install breeze gnome-themes-standard</code><br>
@@ -174,7 +174,9 @@ Improve firefox font rendering by taking away bitmap fonts<br>
 <code>restart = loginctl reboot</code><br>
 <code>shutdown = loginctl poweroff</code></p>
 <p>Or just copy my config over to ~/.config/</p>
-<p>Also, it would be a good idea to read <a href="https://docs.voidlinux.org/config/power-management.html">the Void Linux Power Management page.</a></p>
+<p>Also, it would be a good idea to read the <a href="https://docs.voidlinux.org/config/power-management.html">Void Linux Power Management page.</a></p>
+
+<hr>
 
 ## Notes:
 
