@@ -32,7 +32,7 @@ use DOS (MBR) for BIOS system (gpt for efi)</p>
 </ol>
 <p>reboot after install</p>
 
-## User (my user has not been created after install)
+## User (my user was not created after install)
 <p>
 <code># useradd -m chris </code><br>
 <code># passwd chris (then follow prompts)</code><br>
