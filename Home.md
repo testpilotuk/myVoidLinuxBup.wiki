@@ -85,7 +85,8 @@ Set keyboard layout if needed:<br>
 <code>$ sudo sv up cupsd</code><br>
 <code>$ sudo sv up avahi-daemon</code><br>
 <code>$ system-config-printer</code></p>
-<p>
+<p><strong>NOTE: </strong>If you are installing on a VM you may need to edit picom.conf and comment out vsync. I usually like to create my own configs over time as I learn but in this case my picom.conf is copied from Derek Taylor's (<a href="https://distro.tube/">DistroTube</a>)gitlab dotfiles repo as, initially I did n't know much about picom, but now I am staying with it as it is a very readable, short-and-to-the-point config file and is well commented</p>
+
 <hr>
 
 ### Edit lightdm.conf
