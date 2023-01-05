@@ -52,9 +52,9 @@ keep /current at the end eg https://repo-de.voidlinux.org/current</p>
 <p>
 <code>$ sudo xbps-install -S (to sync mirrors)</code><br>
 <code>$ sudo xbps-install -Su  (check for updates)</code><br>
-<code>$ sudo xbps-install -S xorg dbus elogind vim</code>
+<code>$ sudo xbps-install -S xorg dbus elogind vim psmisc</code>
 </p>
-<p> I use xorg for my display server, dbus for inter-process comms, elogind tracks logged in users and I prefer to use vim rather than vi.</p>
+<p> I use xorg for my display server, dbus for inter-process comms, elogind tracks logged in users and I prefer to use vim rather than vi. I also install psmisc proc filesystem utilities for killall etc.</p>
 
 <p>Symbolic links to auto run services:<br>
 <code>$ sudo ln -s /etc/sv/dbus /var/service</code><br>
