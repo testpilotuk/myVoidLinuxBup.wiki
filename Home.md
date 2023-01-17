@@ -73,7 +73,7 @@ Set keyboard layout if needed:<br>
 <pre>
 <code>$ sudo xbps-install openbox obconf obmenu-generator picom tint2 xterm</code>
 <code>$ sudo xbps-install lightdm lightdm-gtk3-greeter alacritty lxappearance</code> 
-<code>$ sudo xbps-install nitrogen pipewire pipewire-pluse NetworkManager git curl wget</code>
+<code>$ sudo xbps-install nitrogen pipewire wireplumber qpwgraph NetworkManager git curl wget</code>
 <code>$ sudo xbps-install fontmanager firefox dmenu xdg-desktop-portal-gtk cups avahi nss-mdns</code>
 <code>$ sudo xbps-install gnome-backgrounds mate-backgrounds nerd-fonts nerd-fonts-otf</code>
 <code>$ sudo xbps-install system-config-printer Thunar leafpad</code>
