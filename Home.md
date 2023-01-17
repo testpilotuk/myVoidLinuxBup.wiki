@@ -84,7 +84,7 @@ Set keyboard layout if needed:<br>
 <code>$ sudo ln -s /etc/sv/avahi-daemon /var/service</code><br>
 <code>$ sudo sv up cupsd</code><br>
 <code>$ sudo sv up avahi-daemon</code><br>
-<code>$ system-config-printer</code></p>
+
 <p><strong>NOTE: </strong>If you are installing on a VM you may need to edit picom.conf and comment out the vsync entry. I usually like to create my own configs as I learn over time but in this case my picom.conf is copied directly from Derek Taylor's (<a href="https://distro.tube/">DistroTube</a>) gitlab dotfiles repo as I am still studying picom and it's options. For now I will be staying with DT's config as it is a very readable, short-and-to-the-point config file and is well commented.</p>
 
 <hr>
