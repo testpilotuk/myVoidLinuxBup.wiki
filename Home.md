@@ -48,18 +48,26 @@ Use CFdisk for partioning and use DOS (MBR) for BIOS systems (gpt for efi)
 reboot after install
 
 ### User not created after install
-`# useradd -m` *username*
-`# passwd` *password* (then follow prompts)
-`# usermod -a -G wheel,floppy,audio,video,cdrom,optical,kvm,xbuilder` *username*
-`# su` *username*
-`$ mkdir Documents Downloads Music Pictures Public videos`
+`# useradd -m` *username*  
+
+`# passwd` *password* (then follow prompts)  
+
+`# usermod -a -G wheel,floppy,audio,video,cdrom,optical,kvm,xbuilder` *username*  
+
+`# su` *username*  
+
+`$ mkdir Documents Downloads Music Pictures Public videos`  
 
 ### Setup mirrors including non-free repository
-`$ sudo xbps-install -Su xbps`
-`$ sudo xbps-install -S void-repo-nonfree`
-`$ sudo mkdir -p /etc/xbps.d`
-`$ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/`
-`$ sudo cp /usr/share/xbps.d/10-repository-nonfree.conf /etc/xbps.d/`
+`$ sudo xbps-install -Su xbps`  
+
+`$ sudo xbps-install -S void-repo-nonfree`  
+
+`$ sudo mkdir -p /etc/xbps.d`  
+
+`$ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/`  
+
+`$ sudo cp /usr/share/xbps.d/10-repository-nonfree.conf /etc/xbps.d/`  
 
 <strong>NOTE: </strong>Edit the config files to a repository near you using [Void Mirrors](https://docs.voidlinux.org/xbps/repositories/mirrors/index.html) as a guide,
 keep /current at the end eg `https://repo-de.voidlinux.org/current`
