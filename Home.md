@@ -76,18 +76,24 @@ reboot after install
 
 `$ sudo xbps-install -Su`  (to check for updates)
 
-I use xorg for my display server, dbus for inter-process comms, elogind tracks logged in users and I prefer to use vim rather than vi. I also install psmisc proc filesystem utilities for killall etc.
+I use xorg for my display server, dbus for inter-process comms, elogind tracks logged in users and I prefer to use vim rather than vi. I also install psmisc proc filesystem utilities for killall etc.  
+
 `$ sudo xbps-install -S xorg dbus elogind vim psmisc`
 
-Create symbolic links to auto run services:
-`$ sudo ln -s /etc/sv/dbus /var/service`
+Create symbolic links to auto run services:  
+
+`$ sudo ln -s /etc/sv/dbus /var/service`  
+
 `$ sudo ln -s /etc/sv/elogind /var/service`
 
-Now start those services:
-`$ sudo sv up dbus`
+Now start those services:  
+
+`$ sudo sv up dbus`  
+
 `$ sudo sv up elogind`
 
-Set keyboard layout if needed:
+Set keyboard layout if needed:  
+
 `$ sudo setxkbmap -layout gb`
 
 * * *
