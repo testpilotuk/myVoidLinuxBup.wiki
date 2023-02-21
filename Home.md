@@ -19,10 +19,14 @@ Username 'root' and the password 'voidlinux'
 ## Installing the base system
 ### xbps package manager
 The package manager for Void is XBPS and the following commands will get you started:
-`sudo xbps-install -S` (syncs mirrors)
-`sudo xbps-install -Su` (updates installed software)
-`sudo xbps-query -Rs` *item-to-search-for*
-`sudo xbps-install -S` *item-to-install*
+`sudo xbps-install -S` (syncs mirrors)  
+
+`sudo xbps-install -Su` (updates installed software)  
+
+`sudo xbps-query -Rs` *item-to-search-for*  
+
+`sudo xbps-install -S` *item-to-install*  
+
 `sudo xbps-remove` *item-to-remove*
 
 For a more in-depth description see: [Void Linux XBPS Package Manager](https://docs.voidlinux.org/xbps/index.html)
