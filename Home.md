@@ -4,7 +4,7 @@ Welcome to the my VoidLinux backup wiki! These are my personal notes to guide me
 
 Username 'root' and the password 'voidlinux'
 
-[An image of my desktop](https://github.com/testpilotuk/myVoidLinuxBup/raw/main/images/testpilotuk-openbox-desktop.png)
+[[https://github.com/testpilotuk/myVoidLinuxBup/raw/main/images/testpilotuk-openbox-desktop.png]]
 
 ### Prerequisites
 - A working ISO of a X86_64 VoidLinux base Live Image burned to a USB stick
