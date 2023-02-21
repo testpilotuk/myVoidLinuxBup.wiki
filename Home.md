@@ -69,10 +69,11 @@ reboot after install
 
 `$ sudo cp /usr/share/xbps.d/10-repository-nonfree.conf /etc/xbps.d/`  
 
-<strong>NOTE: </strong>Edit the config files to a repository near you using [Void Mirrors](https://docs.voidlinux.org/xbps/repositories/mirrors/index.html) as a guide,
-keep /current at the end eg `https://repo-de.voidlinux.org/current`
+<strong>NOTE: </strong>Edit the config files to a repository near you using [Void Mirrors](https://docs.voidlinux.org/xbps/repositories/mirrors/index.html) as a guide, keep /current at the end eg `https://repo-de.voidlinux.org/current`  
 
-`$ sudo xbps-install -S` (to sync mirrors)
+
+`$ sudo xbps-install -S` (to sync mirrors)  
+
 `$ sudo xbps-install -Su`  (to check for updates)
 
 I use xorg for my display server, dbus for inter-process comms, elogind tracks logged in users and I prefer to use vim rather than vi. I also install psmisc proc filesystem utilities for killall etc.
@@ -224,5 +225,3 @@ Edit:
 
 or use your new right click menu links
 
-## Reference
-All text is taken from [my github page](https://github.com/testpilotuk/myVoidLinuxBup/wiki)
