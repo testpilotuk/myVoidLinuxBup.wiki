@@ -1,7 +1,8 @@
 # Void Linux X86_64 Base Image Install Guide (for me)
 ## Introduction
-Welcome to the my VoidLinux backup wiki! These are my personal notes to guide me through installing Void Linux Base image and create a customised version of an Openbox desktop with the X11 display server and Pipewire for sound. If others are able to make use of it that's great too, I will attempt to make this wiki more legible over time. During the install you will use the following credentials. Also note that the Void linux official documentation is improving all the time and you may be able to configure your system using only that as a guide.
+Welcome to the my VoidLinux backup wiki! These are my personal notes to guide me through installing Void Linux Base image and create a customised version of an Openbox desktop with the X11 display server and Pipewire for sound. If others are able to make use of it that's great too, I will attempt to make this wiki more legible over time. Also note that the Void linux official documentation is improving all the time and you may be able to configure your system using only that as a guide.
 
+During the install you will use the following credentials:
 Username 'root' and the password 'voidlinux'
 
 [[https://github.com/testpilotuk/myVoidLinuxBup/raw/main/images/testpilotuk-openbox-desktop.png]]
