@@ -1,6 +1,6 @@
 # Void Linux X86_64 Base Image Install Guide (for me)
 ## Introduction
-Welcome to the my VoidLinux backup wiki! These are my personal notes to guide me through installing Void Linux Base image and create a customised version of an Openbox desktop with the X11 display server and Pipewire for sound. If others are able to make use of it that's great too, I will attempt to make this wiki more legible over time. During the install you will use the following credentials
+Welcome to the my VoidLinux backup wiki! These are my personal notes to guide me through installing Void Linux Base image and create a customised version of an Openbox desktop with the X11 display server and Pipewire for sound. If others are able to make use of it that's great too, I will attempt to make this wiki more legible over time. During the install you will use the following credentials. Also note that the Void linux official documentation is improving all the time and you may be able to configure your system using only that as a guide.
 
 Username 'root' and the password 'voidlinux'
 
@@ -181,9 +181,9 @@ Now logout and log back in to check everything is working as expected.
 ## Sound with Pipewire
 `$ sudo xbps-install -S pipewire wireplumber qpwgraph`  
 
-For a complete tutorial on the initial setup of Pipewire read [Yurifuko's Wiki](https://github.com/yurifuko/dotfiles/wiki/Guides#how-to-pipewire-w-wireplumber-on-void-linux)  
+For a guidence on the initial setup of Pipewire read the [Void Linux Hanbook](https://docs.voidlinux.org/config/media/pipewire.html). I originally linked to Yurifuko's github Wiki on how to configure pipewire with wireplumber but the content of that page has changed and no longer reflects its title.  
 
-Edit .config/openbox/autostart and add pipewire & to the file like this:  
+Once Pipewire is configured, edit .config/openbox/autostart and add pipewire & to the file like this:  
 
 ```
 xrandr --output Virtual-1 --mode 1920x1080 --rate 60 &
