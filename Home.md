@@ -251,8 +251,5 @@ YouTube [video by downthecrop](https://youtu.be/r5HzpWK7SBY) on installing Openb
 YouTube [video by DistroTube](https://youtu.be/T-rQ7iV0agY) on installing Openbox
 
 Edit:
-.config/tint2rc (for panel changes)
-.config/openbox/rc.xml (for keybindings)
-
-or use your new right click menu links and edit in your favourite GUI text editor.
+.config/tint2rc (for panel changes) and .config/openbox/rc.xml (for keybindings) or use your new right click menu links and edit in your favourite GUI text editor.
 
