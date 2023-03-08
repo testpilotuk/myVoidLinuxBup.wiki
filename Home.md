@@ -254,5 +254,5 @@ Edit:
 .config/tint2rc (for panel changes)
 .config/openbox/rc.xml (for keybindings)
 
-or use your new right click menu links
+or use your new right click menu links and edit in your favourite GUI text editor.
 
