@@ -70,7 +70,8 @@ $ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/
 
 ```
 
-<strong>NOTE: </strong>Edit the copied config file in /etc/xbps.d/ to change the default repo to a repository near you using [Void Mirrors](https://docs.voidlinux.org/xbps/repositories/mirrors/index.html) to find the one nearest to your location, **IMPORTANT**: keep /current at the end eg `https://repo-de.voidlinux.org/current`  
+<strong>NOTE: </strong>Edit the copied config file in /etc/xbps.d/ to change the default repo to a repository near you using [Void Mirrors](https://docs.voidlinux.org/xbps/repositories/mirrors/index.html) to find the one nearest to your location.<br/>
+**IMPORTANT**: keep /current at the end eg `https://repo-de.voidlinux.org/current`  
 
 `$ sudo xbps-install -S` (to sync mirrors)  
 
