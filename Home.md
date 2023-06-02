@@ -93,17 +93,25 @@ I use xorg for my display server, dbus for inter-process comms, elogind tracks l
 
 `$ sudo xbps-install -S xorg dbus elogind vim psmisc`
 
+I then grab networking tools  
+
+`$ sudo xbps-install -S NetworkManager avahi nss-mdns`  
+
 Create symbolic links to auto run services:  
 
 `$ sudo ln -s /etc/sv/dbus /var/service`  
 
 `$ sudo ln -s /etc/sv/elogind /var/service`
 
+`$ sudo ln -s /etc/sv/avahi-daemon /var/service`  
+
 Now start those services:  
 
 `$ sudo sv up dbus`  
 
 `$ sudo sv up elogind`
+
+`$ sudo sv up avahi-daemon`  
 
 Set keyboard layout if needed:  
 
@@ -120,25 +128,17 @@ Now I install other desktop related tools
 
 `$ sudo xbps-install nitrogen xdg-desktop-portal-gtk lxappearance gnome-backgrounds mate-backgrounds nerd-fonts nerd-fonts-otf`  
 
-I then grab networking tools  
-
-`$ sudo xbps-install -S NetworkManager avahi nss-mdns`  
-
 and some essentials  
 
 `$ sudo xbps-install -S git curl wget alacritty  fontmanager firefox dmenu cups system-config-printer Thunar leafpad`  
 
 <strong>NOTE: </strong>Polkit will be installed with the above as a dependency
 
-Let's start some more services:  
+Start the cups service:  
 
 `$ sudo ln -s /etc/sv/cupsd /var/service`  
 
-`$ sudo ln -s /etc/sv/avahi-daemon /var/service`  
-
 `$ sudo sv up cupsd`  
-
-`$ sudo sv up avahi-daemon`  
 
 <strong>NOTE: </strong>If you are installing on a VM you may need to edit picom.conf and comment out the vsync entry.  
 
