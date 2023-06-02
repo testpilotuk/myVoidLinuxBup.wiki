@@ -76,12 +76,15 @@ $ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/
 `$ sudo xbps-install -S` (to sync mirrors)  
 
 Update the xbps package manager
+
 `$ sudo xbps-install -u xbps`  
 
 Get the non free repo 
+
 `$ sudo xbps-install -S void-repo-nonfree`  
 
 Copy it over to your /etc/xbps.d/ dir and edit the file as you did above with the main repo.
+
 `$ sudo cp /usr/share/xbps.d/10-repository-nonfree.conf /etc/xbps.d/`  
 
 `$ sudo xbps-install -Su`  (to check for updates)
