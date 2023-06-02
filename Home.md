@@ -64,9 +64,11 @@ reboot after install
 
 The first step is to setup your main repo by creating a new directory in /etc, copying over the config files and editing them:
 
-`$ sudo mkdir -p /etc/xbps.d`  
+```
+$ sudo mkdir -p /etc/xbps.d
+$ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/
 
-`$ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/`  
+```
 
 <strong>NOTE: </strong>Edit the copied config file in /etc/xbps.d/ to change the default repo to a repository near you using [Void Mirrors](https://docs.voidlinux.org/xbps/repositories/mirrors/index.html) to find the one nearest to your location, **IMPORTANT**: keep /current at the end eg `https://repo-de.voidlinux.org/current`  
 
