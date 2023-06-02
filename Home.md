@@ -61,7 +61,8 @@ reboot after install
 `$ mkdir Documents Downloads Music Pictures Public videos`  
 
 ### Setup mirrors including non-free repository
-First setup your main repo
+
+The first step is to setup your main repo by creating a new directory in /etc, copying over the config files and editing them:
 `$ sudo mkdir -p /etc/xbps.d`  
 
 `$ sudo cp /usr/share/xbps.d/00-repository-main.conf /etc/xbps.d/`  
