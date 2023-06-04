@@ -67,7 +67,7 @@ Also, it would be a good idea to read the [Void Linux Power Management page.](ht
 
 * * *
 
-## Notes:
+## Useful links:
 YouTube [video by General F Stab](https://youtu.be/N_8ieQAThqk) on installing Void Linux with i3-gaps
 
 YouTube [video by downthecrop](https://youtu.be/r5HzpWK7SBY) on installing Openbox
