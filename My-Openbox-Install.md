@@ -1,6 +1,5 @@
-# My Openbox Install
+# Install the Openbox window manager
 
-## Window manager
 First I install the basic packages I need for Openbox and that includes xterm as you will be able to access that terminal from the right-click menu when you first log in to Openbox. Once the menu has been configured you can access the other programs installed on your system. Obmenu-generator will help us with that, picom is a compositor, tint2 handles our panel / taskbar and lightdm is our display manager.
 
 `$ sudo xbps-install -S openbox obconf obmenu-generator picom tint2 xterm lxappearance `  
