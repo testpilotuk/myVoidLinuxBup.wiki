@@ -1,43 +1,62 @@
-# Install dwm after a Base Void Linux install
-This consists of my notes take from watching the video tutorials given by **Jake@Linux** on youTube.
-Watch the videos for a full appreciation of the process.
+# Install and patch dwm
+These are my own notes taken from various sources and, although you are welcome to use them, it would be best to also do your own research. In particular, I would read the suckless.org documentation.
 
-Use my Openbox tutorial to install Void up to and Including the dbus and elogind installs and service
-setup.
+Use my Base install notes to install the Void Base and useful packages before adding the dwm desktop and then add these dependencies for dmw.
 
 ```
-$ sudo xbps-install -S xorg xinit git make vim psmisc
-$ sudo xbps-install -S base-devel libX11-devel libXft-devel libXinerama-devel freetype-devel fontconfig-devel
-$ sudo xbps-install -S firefox
+$ sudo xbps-install -S xinit make base-devel libX11-devel libXft-devel libXinerama-devel freetype-devel fontconfig-devel
 ```
-
-`$startx /usr/local/bin/firefox`
-Navigate to suckless.org and download dwm and st (tarballs).
 
 `mkdir .config` plus any user dirs you would like
 `mkdir .config/suckless` and cd into it
-move the dwm and st tarballs to the suckless dir.
-run `tar -xvf` on both the dwm and st tarballs to extract them.
+Download dwm, st and dmenu using:
 
-cd into *dwm* and *st* in turn and run: `$ sudo make clean install` in each dir.
+```
+$ git clone git://git.suckless.org/dwm
+$ git clone git://git.suckless.org/st
+$ git clone git://git.suckless.org/dmenu
+```
 
+$ cd into each of the above new dirs, create a new branch, install and commit the changes:
+
+```
+$ git branch new-branch-name (eg my_dwm)
+$ git checkout new-branch-name
+$ make
+$ sudo make install
+$ git add .
+$ git commit -m "Make initial install"
+```
+Install dwm and other suckless tools in this manner.
+
+To start your desktop 
 `$ startx /usr/local/bin/dwm` 
 
 **Tip**: open a terminal with alt + shift + Return
 **Tip**: close a window with alt + shift + c
+**Tip**: logout out of dwm desktop with alt + shift + q
 Note that by default the alt key is the default meta key.
 
-The above install method:
-download a tarball from suckless to your .config/suckless dir then extract using `tar -xvf`, cd
-into the new dir and run `sudo make clean install` will be the same for all suckless tools so
-further instructions will just state *download and install x*.
+## Lightdm
 
-Now, in the terminal:
-`$ vim .xinitrc` and enter the following:
+Create a .desktop entry for dwm:
 
-*exec /usr/local/bin/dwm*
+$ sudo mkdir /usr/share/xsessions
+$ sudo vim /usr/share/xsessions/dwm.desktop
 
-On reboot you only need to enter `$ startx` to start dwm.
+Make the following entry:
+
+[Desktop Entry]
+Encoding=UTF-8
+Name=Dwm
+Comment=Dynamic window manager
+Exec=dwm
+Icon=dwm
+Type=XSession
+
+`$ sudo ln -s /etc/sv/lightdm /var/service`  
+
+`$ sudo loginctl reboot`  
 
 ## Patching
 
@@ -45,40 +64,43 @@ On reboot you only need to enter `$ startx` to start dwm.
 
 - In a terminal `$ firefox` - Firefox opens on workspace 9 by default.
 - Navigate to suckless.org 
-- click dwm > patches and scroll down to the systray patch
+- click dwm and then patches and scroll down to the systray patch
 - download by right-clicking and clicking 'save link as' 
 - save the .diff link in .config/suckless/dwm folder.
 - then go to the tools menu and click on slstatus and git clone the given link
-- cd into slstatus
+- cd into slstatus and install in the method used for other suckless tools (dwm, st etc...)
 
-`$ sudo make clean install`
-
-`vim .xinitrc` and before the exec line enter:
+`vim ~/.xinitrc` and enter:
 *slstatus &*
 
 cd into the dwm dir and ls  - its handy to see the name of the file you will be patching
 `$ patch -p1 < dwm-systray-6.4.diff`
 
 If the patch passes without any errors then:
-`$ sudo cp config.def.h config.h`
-
-`$ sudo make clean install`
+```
+$ sudo cp config.def.h config.h
+$ make
+$ sudo make install
+```
 
 If there are errors follow this method:
 - The output text will tell you which lines failed and give you the filename you need to correct.
 - If you run ls you should see the file(s) in question and also a rejected file with a .rej extension
 - eg. if the issue is with config.def.h there should also be a config.def.h.rej file. To edit with vim
  `vim config.def.h`  then run the following command to get a vertical split view of both files:
- `:new config.def.h.rej` to move between splits *ctl + w + w*
+ `:new config.def.h.rej` to move between splits use the key combo *ctl + w + w*
 -  In the reject file, look for lines that need to be added which will start with a plus sign 
 or lines that need to be deleted which will start with a minus sign. 
--  Insert or delete them in the appropriate place in the file by using unchanged lines in both files as a guide.
+-  Insert or delete them in the appropriate place in the target file by using unchanged lines in both files as a guide.
 
-`$ sudo cp config.def.h config.h`
+```
+$ sudo cp config.def.h config.h
+$ make
+$ sudo make install
 
-`$ sudo make clean install`
+```
 
-logout/login then `startx`
+logout/login
 
 This process is the same for all patches so for further patches I will only state *patch x*.
 
@@ -92,7 +114,7 @@ Download the autostart patch from suckless.org and patch.
 Now `$ mkdir .dwm` in your home dir and cd into it
 `$ vim autostart.sh` and enter the following lines:
 
-```bash
+```
 #! /bin/bash
 #
 slstatus &
@@ -100,7 +122,7 @@ slstatus &
 
 save and quit
 
-Make autostart.sh executable `$ chmod +x autostart.sh`  and delete slstatus line in .xinitrc as it's no longer needed.
+Make autostart.sh executable `$ chmod +x autostart.sh`  and delete the slstatus line in .xinitrc as it's no longer needed.
  
 ## Install wallpaper
 
@@ -112,7 +134,7 @@ Either download some wallpaper using Firefox or use xbps-install to install wall
 add a new line:
 *xwallpaper --zoom ~/path-to-wallpaper/filename &*
 
-## Install Patch 3 - vanity gaps
+## Install vanity gaps
 
 Get the dwm Vanity Gaps patch from [Bakkeby's github repos](https://github.com/bakkeby).
 click on patches repo and scroll to the latest vanitygaps patch, click it and then click `raw` (top right in the file's title bar). Select all and copy the raw text. 
@@ -122,25 +144,30 @@ In a terminal, cd to the dwm dir and
 
 Install the patch in the same manner explained above.
 
-## Install demenu
-
-- Dowload from the suckless/tools section and install.
-- logout/login `startx` and use *mod + p* to run dmenu
-
-## Change startup
-
-`$ vim .bash_profile`
-on a new line type:
-
-`[[ $(ps -e | grep startx) = '']] && startx`
-
-Quit dwm and exit tty login session then login and you should just start an x session on login.
-
 ## More patches
-download and install the exitmenu and restartsig patches.
+download and install the *exitmenu* and *restartsig* patches.
 
 **Tip**: for the dmenu exit menu use alt + shift + e
 
 ## Editing config files
-Edit config.def.h or confing.h directly then `make clean install`.
+Edit config.def.h and then copy to config.h
 
+```
+$ make
+$ sudo make install
+```
+
+## Sources
+[The Suckless.org documentation](https://suckless.org/)
+
+[Juan Castro's Blog post](https://blog.juancastro.xyz/en/posts/dwm/)
+
+[Codeberg article on installing the Jonaburg Picom Fork](https://codeberg.org/cyberneko/picom-jonaburg-template)
+
+[Jonaburg's Picom Github page](https://github.com/jonaburg/picom)
+
+[Bakkeby's Patches repo (I don't use flexipatch)](https://github.com/bakkeby/patches)
+
+[Jake@Linux's YouTube Page](https://www.youtube.com/@JakeLinux)
+
+[Ben Mills's dwm.desktop entry](https://github.com/benmills/dwm/blob/master/pkg/dwm/usr/share/xsessions/dwm.desktop)
