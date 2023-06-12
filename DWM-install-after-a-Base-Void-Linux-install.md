@@ -145,9 +145,27 @@ In a terminal, cd to the dwm dir and
 Install the patch in the same manner explained above.
 
 ## More patches
-download and install the *exitmenu* and *restartsig* patches.
+I like to install the following additional patches on dwm:
+
+actualfullscreen
+alternativetags
+autostart
+bar-height-spacing
+cyclelayouts
+exitmenu
+pertag
+colorbar
+restartsig
+named scratchpads
 
 **Tip**: for the dmenu exit menu use alt + shift + e
+
+and the following on st:
+alpha
+scrollback
+scrollback-reflow
+scrollback-mouse
+scrollback-mouse-altscreen
 
 ## Editing config files
 Edit config.def.h and then copy to config.h
