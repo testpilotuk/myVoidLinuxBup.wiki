@@ -59,13 +59,13 @@ Type=XSession
 `$ sudo loginctl reboot`  
 
 ## Single Window Manager
-If you intend to install dwm as your only Window Manager then there is no need to install Lightdm. Just edit ~/.xinitrc in your faveourite text editor and enter the line:
+If you intend to install dwm as your only Window Manager then there is no need to install Lightdm. Just edit ~/.xinitrc in your faveourite text editor and enter the line:<br />
 exec		dwm
 
-You would then just enter startx after login and dwm will start.
+You would then just enter `startx` after login and dwm will start.
 
-If you would like to enter dwm on login without typing startx edit your .bash_profile and enter:
-[[ $(ps -e | grep startx) = ' ' ]] && startx
+If you would like to enter dwm on login without typing `startx` edit your .bash_profile and enter:<br />
+`[[ $(ps -e | grep startx) = ' ' ]] && startx`
 
 ## Patching
 
