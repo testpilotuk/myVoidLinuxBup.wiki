@@ -147,24 +147,24 @@ Install the patch in the same manner explained above.
 ## More patches
 I like to install the following additional patches on dwm:
 
-actualfullscreen
-alternativetags
-autostart
-bar-height-spacing
-cyclelayouts
-exitmenu
-pertag
-colorbar
-restartsig
-named scratchpads
+actualfullscreen<br />
+alternativetags<br />
+autostart<br />
+bar-height-spacing<br />
+cyclelayouts<br />
+exitmenu<br />
+pertag<br />
+colorbar<br />
+restartsig<br />
+named scratchpads<br />
 
 **Tip**: for the dmenu exit menu use alt + shift + e
 
-and the following on st:
-alpha
-scrollback
-scrollback-reflow
-scrollback-mouse
+and the following on st:<br />
+alpha<br />
+scrollback<br />
+scrollback-reflow<br />
+scrollback-mouse<br />
 scrollback-mouse-altscreen
 
 ## Editing config files
