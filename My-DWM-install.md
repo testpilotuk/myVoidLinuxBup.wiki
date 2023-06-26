@@ -164,6 +164,7 @@ cyclelayouts<br />
 pertag<br />
 colorbar<br />
 named scratchpads<br />
+**NOTE**: I use clearine as a logout UI not a patch.
 
 and the following on st:<br />
 alpha<br />
@@ -179,8 +180,6 @@ Edit config.def.h and then copy to config.h
 $ make
 $ sudo make install
 ```
-
-I use clearine as a logout UI
 ## Sources
 [The Suckless.org documentation](https://suckless.org/)
 
