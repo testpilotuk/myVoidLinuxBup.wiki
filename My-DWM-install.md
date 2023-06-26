@@ -165,8 +165,6 @@ pertag<br />
 colorbar<br />
 named scratchpads<br />
 
-**Tip**: for the dmenu exit menu use alt + shift + e
-
 and the following on st:<br />
 alpha<br />
 scrollback<br />
@@ -182,6 +180,7 @@ $ make
 $ sudo make install
 ```
 
+I use clearine as a logout UI
 ## Sources
 [The Suckless.org documentation](https://suckless.org/)
 
