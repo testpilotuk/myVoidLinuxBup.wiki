@@ -161,10 +161,8 @@ alternativetags<br />
 autostart<br />
 bar-height-spacing<br />
 cyclelayouts<br />
-exitmenu<br />
 pertag<br />
 colorbar<br />
-restartsig<br />
 named scratchpads<br />
 
 **Tip**: for the dmenu exit menu use alt + shift + e
