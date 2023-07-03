@@ -156,17 +156,22 @@ Install the patch in the same manner explained above.
 ## More patches
 I like to install the following additional patches on dwm:
 
+hide-vacant-tags<br />
+pertag<br />
+center<br />
+attatch-bottom<br />
 actualfullscreen<br />
-alternativetags<br />
-autostart<br />
 bar-height-spacing<br />
 cyclelayouts<br />
-pertag<br />
-colorbar<br />
 named scratchpads<br />
+
+nice to have:<br />
+alternativetags<br />
+colorbar<br />
+
 **NOTE**: I use clearine as a logout UI not a patch.
 
-and the following on st:<br />
+and I install the following patches on st:<br />
 alpha<br />
 scrollback<br />
 scrollback-reflow<br />
