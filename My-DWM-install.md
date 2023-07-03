@@ -163,9 +163,9 @@ attatch-bottom<br />
 actualfullscreen<br />
 bar-height-spacing<br />
 cyclelayouts<br />
-named scratchpads<br />
+named scratchpads (but not dwm-scratchtagwins)<br />
 
-nice to have:<br />
+nice to have but more and more I prefer to keep it simple:<br />
 alternativetags<br />
 colorbar<br />
 
