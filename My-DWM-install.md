@@ -164,8 +164,8 @@ actualfullscreen<br />
 bar-height-spacing<br />
 cyclelayouts<br />
 named scratchpads (but not dwm-scratchtagwins)<br />
-restartsig</br />
-exitmenu</br />
+restartsig<br />
+exitmenu<br />
 
 nice to have but more and more I prefer to keep it simple:<br />
 alternativetags<br />
